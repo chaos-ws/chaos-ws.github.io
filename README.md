@@ -13,7 +13,7 @@ Web estática (HTML, CSS y JS sin dependencias). Estética de Devil's Bartender.
 python3 tools/add_work.py ~/Marketing/portfolio/nuevo.jpg --id nombre-corto --title "Título" --cat outfit --date 2026-12-05 --game "Juego" --en "Una línea." --es "Una línea."
 ```
 
-Categorías: `character`, `outfit`, `creature`, `vehicle`, `illustration`, `fanart`, `icon`. Las piezas de los últimos 45 días llevan la cinta «New».
+Categorías: `character`, `outfit`, `creature`, `vehicle`, `weapon`, `illustration`, `fanart`, `icon`. Las piezas de los últimos 45 días llevan la cinta «New».
 
 ## Verla en local
 

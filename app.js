@@ -29,8 +29,8 @@
       "about.p2": "I also study AI & Computer Engineering, which is why I end up building my own games too.",
       "contact.title": "Got a character in mind?",
       "contact.lede": "Discord is the fastest way to reach me.",
-      copied: "Copied: chaosws", newTag: "New", all: "All",
-      cat: { character: "Characters", outfit: "Outfits & skins", creature: "Creatures", vehicle: "Vehicles", illustration: "Illustration", fanart: "Fan art", icon: "Icons" },
+      copied: "Copied: chaosws", newTag: "New", all: "All", more: "Show more",
+      cat: { character: "Characters", outfit: "Outfits & skins", creature: "Creatures", vehicle: "Vehicles", weapon: "Weapons & items", illustration: "Illustration", fanart: "Fan art", icon: "Icons" },
     },
     es: {
       skip: "Saltar a los trabajos",
@@ -53,8 +53,8 @@
       "about.p2": "También estudio IA e Ingeniería Informática, y por eso acabo haciendo mis propios juegos.",
       "contact.title": "¿Tienes un personaje en mente?",
       "contact.lede": "Por Discord te contesto antes.",
-      copied: "Copiado: chaosws", newTag: "Nuevo", all: "Todo",
-      cat: { character: "Personajes", outfit: "Outfits y skins", creature: "Criaturas", vehicle: "Vehículos", illustration: "Ilustración", fanart: "Fanart", icon: "Iconos" },
+      copied: "Copiado: chaosws", newTag: "Nuevo", all: "Todo", more: "Ver más",
+      cat: { character: "Personajes", outfit: "Outfits y skins", creature: "Criaturas", vehicle: "Vehículos", weapon: "Armas y objetos", illustration: "Ilustración", fanart: "Fanart", icon: "Iconos" },
     },
   };
   const store = {
@@ -78,7 +78,9 @@
   /* ---------- galería ---------- */
   let works = [];
   let filter = "all";
-  const ORDER = ["character", "outfit", "creature", "vehicle", "icon", "illustration", "fanart"];
+  const PAGE = 24;
+  let shown = PAGE;
+  const ORDER = ["character", "outfit", "creature", "vehicle", "weapon", "icon", "illustration", "fanart"];
   const NEW_DAYS = 45;
   const isNew = (d) => (Date.now() - new Date(d + "T12:00:00").getTime()) / 864e5 <= NEW_DAYS;
   const fmtDate = (d) => new Date(d + "T12:00:00").toLocaleDateString(lang === "es" ? "es-ES" : "en-GB", { month: "short", year: "numeric" });
@@ -93,7 +95,7 @@
       const n = c === "all" ? works.length : counts[c];
       return `<button class="chip" role="tab" type="button" data-cat="${c}" aria-selected="${c === filter}">${label}<small>${n}</small></button>`;
     }).join("");
-    $$(".chip", box).forEach((b) => b.addEventListener("click", () => { filter = b.dataset.cat; renderFilters(); applyFilter(); }));
+    $$(".chip", box).forEach((b) => b.addEventListener("click", () => { filter = b.dataset.cat; shown = PAGE; revealed = true; renderFilters(); applyFilter(); }));
   }
 
   function renderGallery() {
@@ -105,7 +107,7 @@
       return `<li class="reveal" data-cat="${w.cat}" style="--d:${Math.min(i, 8) * 60}ms">
         <button class="work" type="button" data-i="${i}" aria-label="${alt}">
           ${isNew(w.date) ? `<span class="ribbon">${t("newTag")}</span>` : ""}
-          <span class="pic" style="--ar:${w.w} / ${w.h}"><img src="assets/works/${w.id}-t.webp" alt="" width="${w.w}" height="${w.h}" loading="${i < 4 ? "eager" : "lazy"}" decoding="async" /></span>
+          <span class="pic"><img class="${Math.abs(w.w / w.h - 1.6) > 0.12 ? "fit" : ""}" src="assets/works/${w.id}-t.webp" alt="" width="${w.w}" height="${w.h}" loading="${i < 4 ? "eager" : "lazy"}" decoding="async" /></span>
           <span class="cap"><b>${w.title}</b><span>${meta} · ${fmtDate(w.date)}</span></span>
         </button></li>`;
     }).join("");
@@ -115,8 +117,21 @@
   }
 
   function applyFilter() {
-    $$(".gallery li").forEach((li) => li.classList.toggle("hide", filter !== "all" && li.dataset.cat !== filter));
+    let k = 0;
+    $$(".gallery li").forEach((li) => {
+      const match = filter === "all" || li.dataset.cat === filter;
+      const show = match && k < shown;
+      li.classList.toggle("hide", !show);
+      if (show && revealed) li.classList.add("in");
+      if (match) k++;
+    });
+    const more = $(".more");
+    more.hidden = k <= shown;
+    more.textContent = `${t("more")} (${k - shown})`;
   }
+  // tras el primer filtro o «Ver más», las cartas aparecen ya visibles (sin esperar al scroll)
+  let revealed = false;
+  $(".more").addEventListener("click", () => { revealed = true; shown += PAGE; applyFilter(); });
 
   /* ---------- visor ---------- */
   const box = $(".lightbox");

@@ -201,6 +201,429 @@
     }
   },
   {
+    "id": "forest-troll",
+    "title": "Forest Troll",
+    "cat": "creature",
+    "date": "2026-04-24",
+    "w": 1863,
+    "h": 2048
+  },
+  {
+    "id": "white-coat",
+    "title": "White Coat",
+    "cat": "outfit",
+    "date": "2026-04-19",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "shadow-coat",
+    "title": "Shadow Coat",
+    "cat": "character",
+    "date": "2026-04-17",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "antlered-wanderer",
+    "title": "Antlered Wanderer",
+    "cat": "character",
+    "date": "2026-04-17",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "igris-concept",
+    "title": "Igris Concept",
+    "cat": "character",
+    "date": "2026-04-17",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "igris-concept-silver",
+    "title": "Igris Concept, Silver",
+    "cat": "character",
+    "date": "2026-04-17",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "beast-warrior",
+    "title": "Beast Warrior",
+    "cat": "character",
+    "date": "2026-04-17",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "golden-grace",
+    "title": "Golden Grace",
+    "cat": "outfit",
+    "date": "2026-04-17",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "horned-knight-set",
+    "title": "Horned Knight Set",
+    "cat": "outfit",
+    "date": "2026-04-17",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "equinox-the-severed-soul",
+    "title": "Equinox, the Severed Soul",
+    "cat": "creature",
+    "date": "2026-02-15",
+    "w": 2000,
+    "h": 1250,
+    "game": "Farlands"
+  },
+  {
+    "id": "regulus-lion-of-the-void",
+    "title": "Regulus, Lion of the Void",
+    "cat": "creature",
+    "date": "2026-02-15",
+    "w": 2000,
+    "h": 1742,
+    "game": "Farlands"
+  },
+  {
+    "id": "sojourn-the-transient-blade",
+    "title": "Sojourn, the Transient Blade",
+    "cat": "creature",
+    "date": "2026-02-15",
+    "w": 2000,
+    "h": 1985,
+    "game": "Farlands"
+  },
+  {
+    "id": "forged-for-chaos",
+    "title": "Forged for Chaos",
+    "cat": "weapon",
+    "date": "2026-02-03",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "santa-titan",
+    "title": "Santa Titan",
+    "cat": "character",
+    "date": "2025-11-29",
+    "w": 1200,
+    "h": 750,
+    "game": "Attack on Titan Revolution"
+  },
+  {
+    "id": "krampus-titan",
+    "title": "Krampus Titan",
+    "cat": "character",
+    "date": "2025-11-29",
+    "w": 1200,
+    "h": 750,
+    "game": "Attack on Titan Revolution"
+  },
+  {
+    "id": "goblin-titan",
+    "title": "Goblin Titan",
+    "cat": "character",
+    "date": "2025-11-27",
+    "w": 2000,
+    "h": 1250,
+    "game": "Attack on Titan Revolution"
+  },
+  {
+    "id": "alucard-icon",
+    "title": "Alucard Icon",
+    "cat": "icon",
+    "date": "2025-11-26",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "rank-icons",
+    "title": "Rank Icons",
+    "cat": "icon",
+    "date": "2025-11-26",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "infinity-sorcerer",
+    "title": "Infinity Sorcerer",
+    "cat": "character",
+    "date": "2025-11-07",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "silver-haired-rogue",
+    "title": "Silver-haired Rogue",
+    "cat": "character",
+    "date": "2025-11-07",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "white-crimson-duo",
+    "title": "White & Crimson Duo",
+    "cat": "character",
+    "date": "2025-09-27",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "void-seraph",
+    "title": "Void Seraph",
+    "cat": "character",
+    "date": "2025-09-25",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "mr-ant-tenna",
+    "title": "Mr. Ant Tenna",
+    "cat": "character",
+    "date": "2025-09-21",
+    "w": 1746,
+    "h": 2048
+  },
+  {
+    "id": "shadow-knight-trio",
+    "title": "Shadow Knight Trio",
+    "cat": "outfit",
+    "date": "2025-09-18",
+    "w": 2000,
+    "h": 1250
+  },
+  {
+    "id": "halloween-reaper-icons",
+    "title": "Halloween Reaper Icons",
+    "cat": "icon",
+    "date": "2025-09-12",
+    "w": 1077,
+    "h": 871
+  },
+  {
+    "id": "demonic-rank-icons",
+    "title": "Demonic Rank Icons",
+    "cat": "icon",
+    "date": "2025-09-03",
+    "w": 1152,
+    "h": 2048
+  },
+  {
+    "id": "af-loot-bag",
+    "title": "AF Loot Bag",
+    "cat": "icon",
+    "date": "2025-08-07",
+    "w": 2000,
+    "h": 2000
+  },
+  {
+    "id": "af-orb",
+    "title": "AF Orb",
+    "cat": "icon",
+    "date": "2025-08-07",
+    "w": 2000,
+    "h": 2000
+  },
+  {
+    "id": "af-card",
+    "title": "AF Card",
+    "cat": "icon",
+    "date": "2025-08-07",
+    "w": 2000,
+    "h": 2000
+  },
+  {
+    "id": "af-ticket",
+    "title": "AF Ticket",
+    "cat": "icon",
+    "date": "2025-08-07",
+    "w": 2000,
+    "h": 2000
+  },
+  {
+    "id": "shinigami-outfit",
+    "title": "Shinigami Outfit",
+    "cat": "character",
+    "date": "2025-07-29",
+    "w": 945,
+    "h": 2048
+  },
+  {
+    "id": "gem-sack-chest",
+    "title": "Gem Sack & Chest",
+    "cat": "icon",
+    "date": "2025-07-29",
+    "w": 1061,
+    "h": 2004
+  },
+  {
+    "id": "frost-fur-cape",
+    "title": "Frost Fur Cape",
+    "cat": "outfit",
+    "date": "2025-07-29",
+    "w": 500,
+    "h": 571
+  },
+  {
+    "id": "gyro-zeppeli",
+    "title": "Gyro Zeppeli",
+    "cat": "fanart",
+    "date": "2025-06-29",
+    "w": 1542,
+    "h": 2048
+  },
+  {
+    "id": "hourglass-emblems",
+    "title": "Hourglass Emblems",
+    "cat": "icon",
+    "date": "2025-06-18",
+    "w": 945,
+    "h": 2048
+  },
+  {
+    "id": "snow-rabbit-beast",
+    "title": "Snow Rabbit Beast",
+    "cat": "creature",
+    "date": "2025-04-30",
+    "w": 2000,
+    "h": 1391,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "ribbon-hammer",
+    "title": "Ribbon Hammer",
+    "cat": "icon",
+    "date": "2025-04-30",
+    "w": 2000,
+    "h": 2000,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "igris-armour-crimson",
+    "title": "Igris Armour, Crimson",
+    "cat": "character",
+    "date": "2025-04-20",
+    "w": 1536,
+    "h": 2048
+  },
+  {
+    "id": "igris-armour-void",
+    "title": "Igris Armour, Void",
+    "cat": "character",
+    "date": "2025-04-20",
+    "w": 1536,
+    "h": 2048
+  },
+  {
+    "id": "pencil-portrait",
+    "title": "Pencil Portrait",
+    "cat": "fanart",
+    "date": "2025-01-26",
+    "w": 2000,
+    "h": 1500
+  },
+  {
+    "id": "trafalgar-law",
+    "title": "Trafalgar Law",
+    "cat": "fanart",
+    "date": "2025-01-22",
+    "w": 2000,
+    "h": 1330
+  },
+  {
+    "id": "meditation-skill",
+    "title": "Meditation Skill",
+    "cat": "icon",
+    "date": "2025-01-02",
+    "w": 1200,
+    "h": 1200
+  },
+  {
+    "id": "skeleton-king",
+    "title": "Skeleton King",
+    "cat": "character",
+    "date": "2024-10-20",
+    "w": 941,
+    "h": 1199,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "infernal-dragon-wings",
+    "title": "Infernal Dragon Wings",
+    "cat": "character",
+    "date": "2024-09-17",
+    "w": 1558,
+    "h": 1234,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "celestial-wings",
+    "title": "Celestial Wings",
+    "cat": "character",
+    "date": "2024-09-17",
+    "w": 1408,
+    "h": 1218,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "portal-frame",
+    "title": "Portal Frame",
+    "cat": "weapon",
+    "date": "2024-09-17",
+    "w": 1204,
+    "h": 1216,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "deadpool",
+    "title": "Deadpool",
+    "cat": "fanart",
+    "date": "2024-08-31",
+    "w": 2000,
+    "h": 1514
+  },
+  {
+    "id": "update-5-skin-lineup",
+    "title": "Update 5 Skin Lineup",
+    "cat": "character",
+    "date": "2024-08-24",
+    "w": 682,
+    "h": 1222,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "golden-key",
+    "title": "Golden Key",
+    "cat": "weapon",
+    "date": "2024-08-24",
+    "w": 812,
+    "h": 1226,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "update-4-portal-skins",
+    "title": "Update 4 Portal Skins",
+    "cat": "character",
+    "date": "2024-07-15",
+    "w": 1204,
+    "h": 734,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "starbound-spirit",
+    "title": "Starbound Spirit",
+    "cat": "illustration",
+    "date": "2024-06-30",
+    "w": 2000,
+    "h": 1119
+  },
+  {
     "id": "bar-demon",
     "title": "The Bartender",
     "cat": "illustration",
@@ -211,5 +634,256 @@
       "en": "Personal illustration.",
       "es": "Ilustración personal."
     }
+  },
+  {
+    "id": "tree-spirit",
+    "title": "Tree Spirit",
+    "cat": "creature",
+    "date": "2024-06-20",
+    "w": 910,
+    "h": 1232,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "owl-spirit",
+    "title": "Owl Spirit",
+    "cat": "creature",
+    "date": "2024-06-20",
+    "w": 1004,
+    "h": 866,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "frost-dress",
+    "title": "Frost Dress",
+    "cat": "outfit",
+    "date": "2024-06-20",
+    "w": 1042,
+    "h": 1240,
+    "game": "Anime Defenders"
+  },
+  {
+    "id": "ink-portrait",
+    "title": "Ink Portrait",
+    "cat": "fanart",
+    "date": "2024-01-01",
+    "w": 373,
+    "h": 487
+  },
+  {
+    "id": "pencil-study",
+    "title": "Pencil Study",
+    "cat": "fanart",
+    "date": "2024-01-01",
+    "w": 730,
+    "h": 942
+  },
+  {
+    "id": "crystal-emblem",
+    "title": "Crystal Emblem",
+    "cat": "icon",
+    "date": "2024-01-01",
+    "w": 644,
+    "h": 828
+  },
+  {
+    "id": "spiked-helmet",
+    "title": "Spiked Helmet",
+    "cat": "icon",
+    "date": "2024-01-01",
+    "w": 421,
+    "h": 390
+  },
+  {
+    "id": "crimson-butler-coat",
+    "title": "Crimson Butler Coat",
+    "cat": "outfit",
+    "date": "2024-01-01",
+    "w": 569,
+    "h": 620
+  },
+  {
+    "id": "spiked-warhammer",
+    "title": "Spiked Warhammer",
+    "cat": "weapon",
+    "date": "2024-01-01",
+    "w": 930,
+    "h": 894
+  },
+  {
+    "id": "twin-blades",
+    "title": "Twin Blades",
+    "cat": "icon",
+    "date": "2023-12-26",
+    "w": 2000,
+    "h": 2000,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "flame-twin-blades",
+    "title": "Flame Twin Blades",
+    "cat": "weapon",
+    "date": "2023-12-26",
+    "w": 2000,
+    "h": 2000,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "frost-dagger",
+    "title": "Frost Dagger",
+    "cat": "weapon",
+    "date": "2023-12-26",
+    "w": 2000,
+    "h": 2000,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "ice-katana",
+    "title": "Ice Katana",
+    "cat": "weapon",
+    "date": "2023-12-26",
+    "w": 2000,
+    "h": 2000,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "undead-pack-gun",
+    "title": "Undead Pack Gun",
+    "cat": "weapon",
+    "date": "2023-11-08",
+    "w": 1239,
+    "h": 622
+  },
+  {
+    "id": "sugar-skull-revolver",
+    "title": "Sugar Skull Revolver",
+    "cat": "weapon",
+    "date": "2023-11-08",
+    "w": 885,
+    "h": 514
+  },
+  {
+    "id": "bat-shotgun",
+    "title": "Bat Shotgun",
+    "cat": "weapon",
+    "date": "2023-11-08",
+    "w": 1141,
+    "h": 500
+  },
+  {
+    "id": "soul-rifle",
+    "title": "Soul Rifle",
+    "cat": "weapon",
+    "date": "2023-10-01",
+    "w": 1123,
+    "h": 779,
+    "game": "Da Hood"
+  },
+  {
+    "id": "soul-knife",
+    "title": "Soul Knife",
+    "cat": "weapon",
+    "date": "2023-10-01",
+    "w": 1146,
+    "h": 597,
+    "game": "Da Hood"
+  },
+  {
+    "id": "luffy-gear-5",
+    "title": "Luffy Gear 5",
+    "cat": "fanart",
+    "date": "2023-08-13",
+    "w": 828,
+    "h": 633
+  },
+  {
+    "id": "red-sketch",
+    "title": "Red Sketch",
+    "cat": "illustration",
+    "date": "2023-06-24",
+    "w": 828,
+    "h": 1393
+  },
+  {
+    "id": "pride",
+    "title": "Pride",
+    "cat": "illustration",
+    "date": "2023-05-27",
+    "w": 2000,
+    "h": 1295
+  },
+  {
+    "id": "city-at-dusk",
+    "title": "City at Dusk",
+    "cat": "illustration",
+    "date": "2023-04-16",
+    "w": 1639,
+    "h": 2048
+  },
+  {
+    "id": "luffy",
+    "title": "Luffy",
+    "cat": "illustration",
+    "date": "2023-04-10",
+    "w": 2000,
+    "h": 1318
+  },
+  {
+    "id": "goggles-sketch",
+    "title": "Goggles Sketch",
+    "cat": "illustration",
+    "date": "2023-04-10",
+    "w": 1638,
+    "h": 2048
+  },
+  {
+    "id": "bowler-hat",
+    "title": "Bowler Hat",
+    "cat": "illustration",
+    "date": "2023-04-10",
+    "w": 1638,
+    "h": 2048
+  },
+  {
+    "id": "star-lantern",
+    "title": "Star Lantern",
+    "cat": "icon",
+    "date": "2022-12-26",
+    "w": 2000,
+    "h": 2000,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "christmas-dress",
+    "title": "Christmas Dress",
+    "cat": "outfit",
+    "date": "2022-12-26",
+    "w": 613,
+    "h": 707,
+    "game": "Grand Piece Online"
+  },
+  {
+    "id": "ink-sketch",
+    "title": "Ink Sketch",
+    "cat": "fanart",
+    "date": "2021-11-22",
+    "w": 1536,
+    "h": 2048
+  },
+  {
+    "id": "chaos",
+    "title": "Chaos",
+    "cat": "illustration",
+    "date": "2021-11-22",
+    "w": 720,
+    "h": 1280
+  },
+  {
+    "id": "inosuke",
+    "title": "Inosuke",
+    "cat": "illustration",
+    "date": "2021-09-13",
+    "w": 400,
+    "h": 400
   }
 ]

@@ -172,7 +172,7 @@ button { font: inherit; color: inherit; }
 .work:hover { transform: translateY(-4px); border-color: var(--line-2); box-shadow: var(--shadow), 0 0 0 1px rgba(201, 162, 74, 0.18); }
 .work:hover .pic::before { transform: translate(-2px, -2px); opacity: 1; }
 .work:hover .pic::after { transform: rotate(180deg) translate(-2px, -2px); opacity: 1; }
-.work .pic { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0e0909; }
+.work .pic { display: block; position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0e0909; }
 .work .pic img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease-out), filter 0.4s; }
 .work:hover .pic img { transform: scale(1.04); }
 .work .cap { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; }
@@ -180,6 +180,10 @@ button { font: inherit; color: inherit; }
 .work .cap span { font: 500 0.85rem var(--f-sc); letter-spacing: 0.06em; color: var(--muted); }
 .ribbon { position: absolute; z-index: 3; top: 14px; right: -36px; transform: rotate(35deg); width: 130px; text-align: center; padding: 4px 0; background: var(--blood); color: #fff3e2; font: 700 0.75rem var(--f-sc); letter-spacing: 0.16em; border-block: 1px solid var(--gold); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); }
 .gallery li.hide { display: none; }
+.work .pic img.fit { object-fit: contain; padding: 8px; }
+.work .pic:has(img.fit) { background: radial-gradient(circle at 50% 45%, #241617, #0e0909 75%); }
+.more { display: flex; margin: 30px auto 0; }
+.more[hidden] { display: none; }
 
 /* ---------- cartas de servicios ---------- */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; perspective: 1200px; }
