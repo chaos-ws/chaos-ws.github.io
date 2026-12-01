@@ -80,7 +80,7 @@
   let filter = "all";
   const PAGE = 24;
   let shown = PAGE;
-  const ORDER = ["character", "outfit", "creature", "vehicle", "weapon", "icon", "illustration", "fanart"];
+  const ORDER = ["character", "outfit", "creature", "weapon", "icon", "illustration"];
   const NEW_DAYS = 45;
   const isNew = (d) => (Date.now() - new Date(d + "T12:00:00").getTime()) / 864e5 <= NEW_DAYS;
   const fmtDate = (d) => new Date(d + "T12:00:00").toLocaleDateString(lang === "es" ? "es-ES" : "en-GB", { month: "short", year: "numeric" });

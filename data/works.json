@@ -2,7 +2,7 @@
   {
     "id": "asym-helicopter",
     "title": "Transport Helicopter",
-    "cat": "vehicle",
+    "cat": "weapon",
     "date": "2026-11-30",
     "w": 2000,
     "h": 1250,
@@ -118,7 +118,7 @@
   {
     "id": "jarona",
     "title": "Jarona",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2026-07-13",
     "w": 1400,
     "h": 834,
@@ -473,7 +473,7 @@
   {
     "id": "gyro-zeppeli",
     "title": "Gyro Zeppeli",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2025-06-29",
     "w": 1542,
     "h": 2048
@@ -523,7 +523,7 @@
   {
     "id": "pencil-portrait",
     "title": "Pencil Portrait",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2025-01-26",
     "w": 2000,
     "h": 1500
@@ -531,7 +531,7 @@
   {
     "id": "trafalgar-law",
     "title": "Trafalgar Law",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2025-01-22",
     "w": 2000,
     "h": 1330
@@ -583,7 +583,7 @@
   {
     "id": "deadpool",
     "title": "Deadpool",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2024-08-31",
     "w": 2000,
     "h": 1514
@@ -665,7 +665,7 @@
   {
     "id": "ink-portrait",
     "title": "Ink Portrait",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2024-01-01",
     "w": 373,
     "h": 487
@@ -673,7 +673,7 @@
   {
     "id": "pencil-study",
     "title": "Pencil Study",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2024-01-01",
     "w": 730,
     "h": 942
@@ -791,7 +791,7 @@
   {
     "id": "luffy-gear-5",
     "title": "Luffy Gear 5",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2023-08-13",
     "w": 828,
     "h": 633
@@ -865,7 +865,7 @@
   {
     "id": "ink-sketch",
     "title": "Ink Sketch",
-    "cat": "fanart",
+    "cat": "illustration",
     "date": "2021-11-22",
     "w": 1536,
     "h": 2048
