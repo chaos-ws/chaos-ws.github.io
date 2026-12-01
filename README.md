@@ -1,4 +1,4 @@
-# Warrior Studios · portfolio
+# ChaosWS · portfolio
 
 Web estática (HTML, CSS y JS sin dependencias). Estética de Devil's Bartender.
 

@@ -1,4 +1,4 @@
-// Warrior Studios · portfolio. Sin dependencias.
+// ChaosWS · portfolio. Sin dependencias.
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);

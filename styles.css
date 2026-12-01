@@ -1,4 +1,4 @@
-/* Warrior Studios · portfolio de David Aldica
+/* ChaosWS · portfolio de David Aldica
    Estética de Devil's Bartender: gótico, rojo sangre y oro viejo. Solo modo oscuro. */
 
 :root {
@@ -284,3 +284,8 @@ button { font: inherit; color: inherit; }
   .reveal { opacity: 1; transform: none; }
   .hero-art { transform: scale(1.04); }
 }
+
+/* ---------- icono de ChaosWS (avatar de X) ---------- */
+.avatar { border-radius: 50%; border: 1px solid var(--gold); box-shadow: 0 0 0 2px var(--bg), 0 0 14px rgba(211, 58, 47, 0.45); object-fit: cover; }
+.brand .avatar { width: 38px; height: 38px; }
+.hero-badge { width: clamp(72px, 9vw, 104px); height: auto; margin-bottom: 18px; }
