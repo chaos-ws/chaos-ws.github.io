@@ -7,7 +7,7 @@ Uso:
 
 Crea assets/works/<id>.webp (grande) y assets/works/<id>-t.webp (miniatura)
 y mete la pieza al principio de data/works.json (lo más nuevo primero).
-Categorías: outfit, creature, vehicle, illustration, fanart, icon.
+Categorías: character, outfit, creature, vehicle, illustration, fanart, icon.
 """
 import argparse
 import json
@@ -18,7 +18,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 WORKS = ROOT / "assets" / "works"
 DATA = ROOT / "data" / "works.json"
-CATS = {"outfit", "creature", "vehicle", "illustration", "fanart", "icon"}
+CATS = {"character", "outfit", "creature", "vehicle", "illustration", "fanart", "icon"}
 
 
 def save(img: Image.Image, path: Path, width: int, quality: int) -> tuple[int, int]:

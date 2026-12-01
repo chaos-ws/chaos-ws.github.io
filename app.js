@@ -30,7 +30,7 @@
       "contact.title": "Got a character in mind?",
       "contact.lede": "Discord is the fastest way to reach me.",
       copied: "Copied: chaosws", newTag: "New", all: "All",
-      cat: { outfit: "Outfits & skins", creature: "Creatures", vehicle: "Vehicles", illustration: "Illustration", fanart: "Fan art", icon: "Icons" },
+      cat: { character: "Characters", outfit: "Outfits & skins", creature: "Creatures", vehicle: "Vehicles", illustration: "Illustration", fanart: "Fan art", icon: "Icons" },
     },
     es: {
       skip: "Saltar a los trabajos",
@@ -54,7 +54,7 @@
       "contact.title": "¿Tienes un personaje en mente?",
       "contact.lede": "Por Discord te contesto antes.",
       copied: "Copiado: chaosws", newTag: "Nuevo", all: "Todo",
-      cat: { outfit: "Outfits y skins", creature: "Criaturas", vehicle: "Vehículos", illustration: "Ilustración", fanart: "Fanart", icon: "Iconos" },
+      cat: { character: "Personajes", outfit: "Outfits y skins", creature: "Criaturas", vehicle: "Vehículos", illustration: "Ilustración", fanart: "Fanart", icon: "Iconos" },
     },
   };
   const store = {
@@ -78,7 +78,7 @@
   /* ---------- galería ---------- */
   let works = [];
   let filter = "all";
-  const ORDER = ["outfit", "creature", "vehicle", "icon", "illustration", "fanart"];
+  const ORDER = ["character", "outfit", "creature", "vehicle", "icon", "illustration", "fanart"];
   const NEW_DAYS = 45;
   const isNew = (d) => (Date.now() - new Date(d + "T12:00:00").getTime()) / 864e5 <= NEW_DAYS;
   const fmtDate = (d) => new Date(d + "T12:00:00").toLocaleDateString(lang === "es" ? "es-ES" : "en-GB", { month: "short", year: "numeric" });

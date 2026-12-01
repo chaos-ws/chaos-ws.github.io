@@ -56,38 +56,38 @@
   {
     "id": "kaido",
     "title": "Kaido",
-    "cat": "creature",
+    "cat": "character",
     "date": "2026-10-28",
     "w": 2000,
     "h": 1250,
     "desc": {
-      "en": "Creature concept inspired by One Piece.",
-      "es": "Concept de criatura inspirado en One Piece."
+      "en": "Character concept based on Kaido (One Piece).",
+      "es": "Concept de personaje basado en Kaido (One Piece)."
     },
     "featured": true
   },
   {
     "id": "megumin",
     "title": "Halloween Megumin",
-    "cat": "fanart",
+    "cat": "character",
     "date": "2026-10-19",
     "w": 1189,
     "h": 651,
     "desc": {
-      "en": "KonoSuba character, Roblox style.",
-      "es": "Personaje de KonoSuba, estilo Roblox."
+      "en": "Character skin based on Megumin (KonoSuba).",
+      "es": "Skin de personaje basada en Megumin (KonoSuba)."
     }
   },
   {
     "id": "gyomei",
     "title": "Gyomei Himejima",
-    "cat": "fanart",
+    "cat": "character",
     "date": "2026-10-19",
     "w": 1150,
     "h": 595,
     "desc": {
-      "en": "Demon Slayer character, Roblox style.",
-      "es": "Personaje de Demon Slayer, estilo Roblox."
+      "en": "Character skin based on Gyomei (Demon Slayer).",
+      "es": "Skin de personaje basada en Gyomei (Demon Slayer)."
     }
   },
   {
