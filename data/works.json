@@ -1,0 +1,215 @@
+[
+  {
+    "id": "asym-helicopter",
+    "title": "Transport Helicopter",
+    "cat": "vehicle",
+    "date": "2026-11-30",
+    "w": 2000,
+    "h": 1250,
+    "game": "Asym: Perpetuity",
+    "desc": {
+      "en": "Twin-rotor transport helicopter. Front, back, side and rotor.",
+      "es": "Helicóptero de transporte de dos rotores. Frontal, trasera, lateral y rotor."
+    },
+    "featured": true
+  },
+  {
+    "id": "titan-mummy",
+    "title": "Mummy Titan",
+    "cat": "outfit",
+    "date": "2026-10-28",
+    "w": 2000,
+    "h": 1250,
+    "game": "Attack on Titan Revolution",
+    "desc": {
+      "en": "Halloween titan skin.",
+      "es": "Skin de titán de Halloween."
+    },
+    "featured": true
+  },
+  {
+    "id": "titan-frankenstein",
+    "title": "Frankenstein Titan",
+    "cat": "outfit",
+    "date": "2026-10-28",
+    "w": 2000,
+    "h": 1250,
+    "game": "Attack on Titan Revolution",
+    "desc": {
+      "en": "Halloween titan skin.",
+      "es": "Skin de titán de Halloween."
+    }
+  },
+  {
+    "id": "titan-witch",
+    "title": "Witch Titan",
+    "cat": "outfit",
+    "date": "2026-10-28",
+    "w": 2000,
+    "h": 1250,
+    "game": "Attack on Titan Revolution",
+    "desc": {
+      "en": "Halloween titan skin.",
+      "es": "Skin de titán de Halloween."
+    }
+  },
+  {
+    "id": "kaido",
+    "title": "Kaido",
+    "cat": "creature",
+    "date": "2026-10-28",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "Creature concept inspired by One Piece.",
+      "es": "Concept de criatura inspirado en One Piece."
+    },
+    "featured": true
+  },
+  {
+    "id": "megumin",
+    "title": "Halloween Megumin",
+    "cat": "fanart",
+    "date": "2026-10-19",
+    "w": 1189,
+    "h": 651,
+    "desc": {
+      "en": "KonoSuba character, Roblox style.",
+      "es": "Personaje de KonoSuba, estilo Roblox."
+    }
+  },
+  {
+    "id": "gyomei",
+    "title": "Gyomei Himejima",
+    "cat": "fanart",
+    "date": "2026-10-19",
+    "w": 1150,
+    "h": 595,
+    "desc": {
+      "en": "Demon Slayer character, Roblox style.",
+      "es": "Personaje de Demon Slayer, estilo Roblox."
+    }
+  },
+  {
+    "id": "gothic-dress",
+    "title": "Gothic Dress",
+    "cat": "outfit",
+    "date": "2026-09-21",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "Outfit concept for a Roblox game.",
+      "es": "Concept de outfit para un juego de Roblox."
+    },
+    "featured": true
+  },
+  {
+    "id": "permafrost",
+    "title": "Permafrost Armour",
+    "cat": "outfit",
+    "date": "2026-09-06",
+    "w": 1081,
+    "h": 671,
+    "desc": {
+      "en": "Forged in permafrost and dark iron.",
+      "es": "Forjada en permafrost y hierro oscuro."
+    }
+  },
+  {
+    "id": "jarona",
+    "title": "Jarona",
+    "cat": "fanart",
+    "date": "2026-07-13",
+    "w": 1400,
+    "h": 834,
+    "desc": {
+      "en": "DELTARUNE fan art.",
+      "es": "Fanart de DELTARUNE."
+    }
+  },
+  {
+    "id": "cosmic-guardian",
+    "title": "Cosmic Guardian",
+    "cat": "outfit",
+    "date": "2026-06-15",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "Dark feathered wings with star-blue edges.",
+      "es": "Alas de plumas oscuras con bordes azul estrella."
+    }
+  },
+  {
+    "id": "abyssal-knight",
+    "title": "Abyssal Knight",
+    "cat": "outfit",
+    "date": "2026-06-15",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "Armour with cold blue light in the cracks.",
+      "es": "Armadura con luz azul fría en las grietas."
+    },
+    "featured": true
+  },
+  {
+    "id": "pure-light",
+    "title": "Pure Light",
+    "cat": "outfit",
+    "date": "2026-06-15",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "White and gold hooded robe.",
+      "es": "Túnica blanca y dorada con capucha."
+    }
+  },
+  {
+    "id": "gold-black",
+    "title": "Gold & Black",
+    "cat": "outfit",
+    "date": "2026-06-15",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "Black uniform with gold trim.",
+      "es": "Uniforme negro con ribetes dorados."
+    }
+  },
+  {
+    "id": "martial-gear",
+    "title": "Martial Gear",
+    "cat": "outfit",
+    "date": "2026-06-15",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "Martial-style outfit.",
+      "es": "Outfit de estilo marcial."
+    }
+  },
+  {
+    "id": "ancient-sage",
+    "title": "Ancient Sage",
+    "cat": "outfit",
+    "date": "2026-06-15",
+    "w": 2000,
+    "h": 1250,
+    "desc": {
+      "en": "Robes of an old wind sage.",
+      "es": "Túnicas de un viejo sabio del viento."
+    }
+  },
+  {
+    "id": "bar-demon",
+    "title": "The Bartender",
+    "cat": "illustration",
+    "date": "2024-06-20",
+    "w": 2000,
+    "h": 1555,
+    "desc": {
+      "en": "Personal illustration.",
+      "es": "Ilustración personal."
+    }
+  }
+]
